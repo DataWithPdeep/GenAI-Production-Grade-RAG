@@ -1,0 +1,61 @@
+
+# ==========================================
+# Advanced RAG - Python 3.11
+# Groq + HuggingFace + FAISS + Cross Encoder
+# ==========================================
+
+# Core LangChain
+langchain>=0.3.0,<1.0.0
+langchain-core>=0.3.0,<1.0.0
+langchain-community>=0.3.0,<1.0.0
+langchain-text-splitters>=0.3.0,<1.0.0
+
+# Groq LLM
+langchain-groq>=0.2.0
+
+# HuggingFace Embeddings
+langchain-huggingface>=0.1.0
+sentence-transformers>=3.0.0
+transformers>=4.45.0
+
+# PyTorch (Cross-Encoder Reranker)
+torch>=2.2.0
+
+# Vector Database
+faiss-cpu>=1.8.0
+
+# Hybrid Search / BM25
+rank-bm25>=0.2.2
+
+# Document Loaders
+pypdf>=5.0.0
+docx2txt>=0.8
+unstructured>=0.15.0
+
+# Reranking
+# Cross-Encoder is provided by sentence-transformers
+
+# Streamlit UI
+streamlit>=1.50.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Data Processing
+numpy>=1.26.0,<2.0
+pandas>=2.2.0
+
+# HTTP / SSL compatibility
+urllib3==1.26.20
+requests>=2.31.0
+
+# Evaluation / Testing
+pytest>=8.0.0
+
+# Optional: API backend
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Optional: Document generation
+reportlab>=4.2.0
+python-docx>=1.1.0
